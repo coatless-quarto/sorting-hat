@@ -7,8 +7,13 @@ website:
   repo-url: https://github.com/coatless-quarto/sorting-hat/
   repo-actions: [edit, issue]
   sidebar:
-    logo: "sorting-hat-animated-logo.svg"
-    logo-alt: "A hexagon logo for the sorting-hat extension."
+    logo:
+      light:
+        path: "sorting-hat-animated-logo.svg"
+        alt: "A hexagon logo for the sorting-hat extension."
+      dark:
+        path: "sorting-hat-animated-logo-dark.svg"
+        alt: "A hexagon logo for the sorting-hat extension."
     style: "floating"
     search: true
     tools:
